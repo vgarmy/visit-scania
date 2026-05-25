@@ -312,8 +312,8 @@ export default function HomeScreen() {
   }, [devResetEverything]);
 
   return (
-    <SafeAreaView className="flex-1 bg-[#2A221A]" edges={["top"]}>
-      <ScrollView className="flex-1 bg-[#6B4E2E] px-4 pt-8" keyboardShouldPersistTaps="handled">
+    <SafeAreaView className="flex-1 bg-[#6B4E2E]" edges={["top"]}>
+      <ScrollView className="px-3 pt-8 bg-[#6B4E2E]" keyboardShouldPersistTaps="handled">
         {/* Header */}
         <View
           className="mb-5 rounded-3xl bg-[#F7F0E4] border border-[#2F251B]/35 px-4 py-4"

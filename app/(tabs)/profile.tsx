@@ -4,7 +4,7 @@ import * as ImagePicker from "expo-image-picker";
 import { useFocusEffect } from "expo-router";
 import { useCallback, useMemo, useState } from "react";
 import { Alert, Image, Pressable, ScrollView, Text, View } from "react-native";
-
+import { SafeAreaView } from "react-native-safe-area-context";
 import { BADGES } from "../../lib/badgeDefinitions";
 import { getUnlockedBadges, type UnlockedBadges } from "../../lib/badgeStorage";
 import {
@@ -285,8 +285,8 @@ export default function ProfileScreen() {
   const rotC = -1;
 
   return (
-    <View className="flex-1 bg-[#2A221A]">
-      <ScrollView className="flex-1 bg-[#6B4E2E] px-4 pt-8">
+    <SafeAreaView className="flex-1 bg-[#6B4E2E]" edges={["top"]}>
+      <ScrollView className="px-3 pt-8">
         {/* Header note */}
         <View
           className="mb-5 rounded-3xl bg-[#F7F0E4] border border-[#2F251B]/35 px-4 py-4"
@@ -529,6 +529,6 @@ export default function ProfileScreen() {
           </Text>
         </View>
       </ScrollView>
-    </View>
+   </SafeAreaView>
   );
 }

@@ -7,6 +7,18 @@ export default function TabsLayout() {
       screenOptions={{
         headerShown: false,
         tabBarActiveTintColor: "#D97706",
+
+        tabBarStyle: {
+          height: 90,
+          paddingTop: 5,
+          paddingBottom: 10,
+          borderTopLeftRadius: 10,
+          borderTopRightRadius: 10,
+        },
+
+        tabBarItemStyle: {
+          paddingVertical: 5,
+        },
       }}
     >
       {/* Hem */}
@@ -25,7 +37,7 @@ export default function TabsLayout() {
         name="sevardheter"
         options={{
           title: "Sevärdheter",
-          headerShown: true,
+          headerShown: false,
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="map-outline" size={size} color={color} />
           ),
@@ -36,7 +48,7 @@ export default function TabsLayout() {
         name="profile"
         options={{
           title: "Profil",
-          headerShown: true,
+          headerShown: false,
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="map-outline" size={size} color={color} />
           ),

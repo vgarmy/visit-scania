@@ -2,7 +2,7 @@ import { FontAwesome } from "@expo/vector-icons";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useCallback, useMemo, useState } from "react";
 import { Image, Pressable, ScrollView, Text, View } from "react-native";
-
+import { SafeAreaView } from "react-native-safe-area-context";
 import { getCompletedTasks } from "../../lib/taskStorage";
 import { getVisitedPlaces } from "../../lib/visitStorage";
 
@@ -93,8 +93,8 @@ export default function SevardheterScreen() {
   }, [selectedCategory]);
 
   return (
-    <View className="flex-1 bg-[#2A221A]">
-      <ScrollView className="flex-1 bg-[#6B4E2E] px-3 pt-3">
+    <SafeAreaView className="flex-1 bg-[#6B4E2E]" edges={["top"]}>
+      <ScrollView className="px-3 pt-8">
         <View className="absolute left-0 top-0 right-0 h-24 bg-black/10" />
         <View className="absolute left-0 bottom-0 right-0 h-28 bg-black/10" />
 
@@ -311,6 +311,6 @@ export default function SevardheterScreen() {
           })}
         </View>
       </ScrollView>
-    </View>
+  </SafeAreaView>
   );
 }
